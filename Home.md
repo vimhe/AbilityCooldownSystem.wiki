@@ -7,7 +7,7 @@ Welcome to the AbilityCooldownSystem wiki!
  3. Open Unreal Project, Open Editor -> Plugins, Find "KeyAbilityMapping" and Enable it.
  4.  Open example map, and run
 
-![image](https://github.com/user-attachments/assets/4212df5f-b7c0-4101-bc0c-34c93c91ed7a)
+![image](https://github.com/user-attachments/assets/66e1a72f-c459-4ad4-9c78-de9453a61a8b)
 
 # How to add new key-Ability data.
 
