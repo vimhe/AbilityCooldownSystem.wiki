@@ -9,6 +9,14 @@ Welcome to the AbilityCooldownSystem wiki!
 
 ![image](https://github.com/user-attachments/assets/66e1a72f-c459-4ad4-9c78-de9453a61a8b)
 
+# How to add Ability Cooldown data.
+
+1. Open DT_Consume. Set RowName to GameplayAbility Name.
+
+![image](https://github.com/user-attachments/assets/0c012808-472d-4487-9959-036655c3e302)
+
+2. Modify Cooldown Type.
+
 # How to add new key-Ability data.
 
 1.Create new Input Action IA_AttackB, add it to "IMC_Default", set press key
