@@ -3,8 +3,8 @@ Welcome to the AbilityCooldownSystem wiki!
 # How to  run example project .
 
  1.  Buy plugins "Ability Cooldown System", and download it  , Add to My Library on Fab
- 2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "KeyAbilityMapping" Install to Engine
- 3. Open Unreal Project, Open Editor -> Plugins, Find "KeyAbilityMapping" and Enable it.
+ 2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "AbilityCooldownSystem" Install to Engine
+ 3. Open Unreal Project, Open Editor -> Plugins, Find "AbilityCooldownSystem" and Enable it.
  4.  Open example map, and run
 
 ![image](https://github.com/user-attachments/assets/66e1a72f-c459-4ad4-9c78-de9453a61a8b)
